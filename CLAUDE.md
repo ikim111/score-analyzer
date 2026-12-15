@@ -1,4 +1,5 @@
 # 정오표 분석기 (score-analyzer) — 작업 안내
+인수인계 노션 페이지: https://app.notion.com/p/4370bc44ff2381449fd1dc1e875209b2
 
 NEIS 정기시험 학생답 정오표(.xlsx)를 브라우저에 놓으면 문항분석·점수분포·반별 비교를 계산하고,
 AI(ChatGPT 무료 등)에 붙여넣을 글(자료 + 쉬운 말 질문)을 만들어 주는 단일 HTML 도구.
@@ -23,6 +24,7 @@ AI(ChatGPT 무료 등)에 붙여넣을 글(자료 + 쉬운 말 질문)을 만들
 3. 확인: `npm test`(가짜 데이터) 또는 `node tests/smoke.js <정오표폴더>` / `node tests/smoke.js <1차폴더> <2차폴더>`
    처음 한 번: `npm install && npx playwright install chromium`
 4. commit & push → 1분 뒤 사이트 반영. 반영 후 https://jeongopyo.vercel.app 에서 한 번 더 확인
+5. 작업이 끝나면 `요청기록.md`에 한 줄 추가 (요청 / 결과(한 일, 커밋 번호) / 남은 것, 학생 이름 쓰지 않기)
 
 ## 개인정보 원칙 (가장 중요)
 - 실제 학생 정오표(.xlsx)는 **절대 저장소에 넣지 않는다** (공개 저장소, `.gitignore`로 막아 둠). 실제 파일은 맥북 다른 폴더에서 경로로만 쓴다
