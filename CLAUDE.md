@@ -15,6 +15,7 @@ AI(ChatGPT 무료 등)에 붙여넣을 글(자료 + 쉬운 말 질문)을 만들
 - `src/page_body.html` — 화면 + UI 스크립트. `/*ANALYZE*/`, `/*COMPARE*/` 자리에 엔진이 들어감
 - `build.py` — 위 조각을 합쳐 `index.html`(배포본) 생성
 - `index.html` — 배포본. **직접 고치지 말고** src를 고친 뒤 `python3 build.py`
+- `public/` — Vercel 배포 폴더. `npm run build`가 index.html을 복사해 만듦(git 제외)
 - `tests/make_synth.js` — 개인정보 없는 가짜 정오표 생성(`tests/data/`, git 제외)
 - `tests/smoke.js` — 브라우저로 열어 파일 넣고 오류·핵심 숫자·학생 이름 섞임·가로 넘침 확인, 스크린샷은 `tests/out/`
 

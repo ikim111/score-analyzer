@@ -5,3 +5,4 @@ data/
 *.xlsx
 *.xls
 .DS_Store
+public/
